@@ -1,0 +1,18 @@
+{
+  "name": "availability-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0 <25"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/core.test.ts tests/snapshot.test.ts",
+    "demo": "node src/demo.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "26.2.0",
+    "typescript": "7.0.2"
+  }
+}

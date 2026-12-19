@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-02",
+  "now": "2026-10-02T05:30:00Z",
+  "timeZone": "Europe/Berlin",
+  "durationMinutes": 60,
+  "calendars": [
+    {
+      "id": "a",
+      "busy": [
+        [
+          "08:00",
+          "10:00"
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "busy": [
+        [
+          "09:00",
+          "11:00"
+        ]
+      ]
+    }
+  ],
+  "updatedCalendars": [
+    {
+      "id": "a",
+      "busy": [
+        [
+          "08:00",
+          "10:00"
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "busy": [
+        [
+          "09:00",
+          "11:00"
+        ],
+        [
+          "11:15",
+          "11:30"
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "start": "11:00",
+    "end": "12:00",
+    "availableAfterUpdate": false
+  }
+}
