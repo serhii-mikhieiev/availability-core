@@ -1,8 +1,14 @@
 # Terminfinder
 
+[![CI](https://github.com/serhii-mikhieiev/availability-core/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/serhii-mikhieiev/availability-core/actions/workflows/ci.yml)
+
 `availability-core` · TypeScript · [Deutsch](./README.de.md)
 
 **What if someone takes the suggested slot before you confirm it?** Terminfinder checks availability again immediately before confirmation.
+
+## Full application and public extract
+
+The complete practice project combines employee/group selection, search criteria, suggestions, rechecks and local appointment creation. The web app and importable n8n workflows use the same search logic; an ERP adapter is prepared. This public extract demonstrates the deterministic core with synthetic calendars and snapshot tests.
 
 ## Finding a shared slot
 
@@ -39,6 +45,8 @@ Expected demo output: `11:00–12:00 → unavailable`. The test suites are [core
 3. **Recheck availability.** If B now has a meeting from 11:15 to 11:30, the proposed slot is no longer available.
 
 ## What the tests distinguish
+
+[Public TypeScript core · 28/28 tests · commit 0fd7333](https://github.com/serhii-mikhieiev/availability-core/actions/runs/50499291862)
 
 - One meeting ends at 11:00 and another starts at 11:00 — no conflict.
 - A new meeting overlaps the proposed slot — conflict.

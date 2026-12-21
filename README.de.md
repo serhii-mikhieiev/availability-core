@@ -1,8 +1,14 @@
 # Terminfinder
 
+[![CI](https://github.com/serhii-mikhieiev/availability-core/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/serhii-mikhieiev/availability-core/actions/workflows/ci.yml)
+
 `availability-core` · TypeScript · [English](./README.md)
 
 **Was passiert, wenn jemand den vorgeschlagenen Termin inzwischen belegt hat?** Terminfinder prüft die Verfügbarkeit unmittelbar vor der Bestätigung erneut.
+
+## Vollständiges Projekt und öffentlicher Auszug
+
+Das vollständige Praxisprojekt führt Mitarbeiter-/Gruppenauswahl, Suchkriterien, Vorschlag, erneute Prüfung und lokale Terminanlage zusammen. Die Web-App und importierbare n8n-Workflows verwenden dieselbe Suchlogik; ein ERP-Adapter ist vorbereitet. Dieser öffentliche Auszug demonstriert den deterministischen Kern mit synthetischen Kalendern und Snapshot-Tests.
 
 ## Ein gemeinsamer Termin
 
@@ -39,6 +45,8 @@ Erwartete Ausgabe: `11:00–12:00 → unavailable`. Die Tests prüfen [Kernlogik
 3. **Erneut prüfen.** Belegt B inzwischen 11:15–11:30 Uhr, ist der Vorschlag nicht mehr verfügbar.
 
 ## Was die Tests unterscheiden
+
+[Öffentlicher TypeScript-Kern · 28/28 Tests · Stand 0fd7333](https://github.com/serhii-mikhieiev/availability-core/actions/runs/50499291862)
 
 - Ende um 11:00 Uhr, neuer Beginn um 11:00 Uhr — kein Konflikt.
 - Eine neue Belegung innerhalb des Vorschlags — Konflikt.
